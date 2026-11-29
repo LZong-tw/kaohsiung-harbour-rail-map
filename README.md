@@ -8,7 +8,7 @@
 | 互動地圖 | [`site/`](site/)（另發布為 Claude artifact「高雄臨港線 1900–2024」） | 地圖與年份操作，以及各年份營運中／已停用的路線清單 |
 | 開放資料 | [`data/`](data/)（GeoJSON，[欄位說明](data/README.md)） | 全部線形與年份、依據的開放格式副本：GitHub 直接顯示成地圖，geojson.io、QGIS 可開啟修改，可轉 KML、GeoPackage |
 
-逐輪工作紀錄在 [`WORKLOG.md`](WORKLOG.md)，參考資料在 [`SOURCES.md`](SOURCES.md)，每個腳本與中繼檔的用途在 [`FILES.md`](FILES.md)。在這個 repo 工作的原則（給 Claude，也給人看）在 [`CLAUDE.md`](CLAUDE.md)。
+逐輪工作紀錄在 [`WORKLOG.md`](WORKLOG.md)，尚未解決的考證與製圖問題在 [`ISSUES.md`](ISSUES.md)，參考資料在 [`SOURCES.md`](SOURCES.md)，每個腳本與中繼檔的用途在 [`FILES.md`](FILES.md)。在這個 repo 工作的原則（給 Claude，也給人看）在 [`CLAUDE.md`](CLAUDE.md)。
 
 ## 網站（GitHub Pages）
 

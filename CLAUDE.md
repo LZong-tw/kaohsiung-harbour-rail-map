@@ -17,7 +17,7 @@
 
 - **開放資料**：`data/*.geojson`（GeoJSON，欄位說明在 `data/README.md`），由 `pipeline/export_geojson.py` 從 `geo_v13.json` 產生，隨每次改線更新。
 
-各檔用途見 `FILES.md`，逐輪紀錄見 `WORKLOG.md`，參考資料見 `SOURCES.md`。
+各檔用途見 `FILES.md`，逐輪紀錄見 `WORKLOG.md`，未解決的考證與製圖問題見 `ISSUES.md`（解決一項就從清單刪掉並在 `WORKLOG.md` 記一筆；每輪回報的「沒做」要與它一致），參考資料見 `SOURCES.md`。
 
 ## 溝通
 
